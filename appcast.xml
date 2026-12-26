@@ -9,6 +9,20 @@
     <language>en</language>
 
     <item>
+      <title>AstroVault 1.16.0</title>
+      <sparkle:releaseNotesLink>https://github.com/spacevault-sketch/AstroVault_Releases/releases/tag/v1.16.0</sparkle:releaseNotesLink>
+      <pubDate>Sat, 26 Dec 2026 17:39:26 +0000</pubDate>
+      <enclosure
+        url="https://github.com/spacevault-sketch/AstroVault_Releases/releases/download/v1.16.0/AstroVault-1.16.0.dmg"
+        sparkle:version="1.16.0"
+        sparkle:shortVersionString="1.16.0"
+        sparkle:edSignature="8jVE6a06+Y2zaluneejAVhJoPPbb2DniKY+zgOdsTd5xLTaRfiXeDtv7XSoqBHufaqlh1Wg42598pOOUtNyxCg=="
+        length="13745511"
+        type="application/octet-stream"/>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+    </item>
+
+    <item>
       <title>AstroVault 1.15.0</title>
       <sparkle:releaseNotesLink>https://github.com/spacevault-sketch/AstroVault_Releases/releases/tag/v1.15.0</sparkle:releaseNotesLink>
       <pubDate>Fri, 25 Dec 2026 21:49:04 +0000</pubDate>
